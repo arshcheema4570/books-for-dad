@@ -1,14 +1,17 @@
-# Third-party notices — Phonon English voice
+# Third-party notices — nano-edge-tts English voice
 
-The English voice in this app is the offline **Phonon 31M** text-to-speech
-model. Its runtime is vendored under `vendor/phonon-tts/`; the voice model
-itself downloads once on first English playback (from Hugging Face,
-`gradium/phonon-31m-en`) and is then cached in the browser.
+The English voice in this app is the offline **nano-edge-tts** (af_heart)
+text-to-speech model. Its runtime is vendored under `vendor/nano-tts/`;
+the ONNX models download once on first English playback (from Hugging
+Face, `drmhse/nano-edge-tts-standalone`) and are then cached in the
+browser. Inference runs with ONNX Runtime Web, loaded from the jsDelivr
+CDN.
 
 | Component | License | Source |
 |---|---|---|
-| Phonon 31M voice model (`gradium/phonon-31m-en`) | Apache-2.0 | `gradium/phonon-31m-en` on Hugging Face |
-| phonon-tts runtime (`vendor/phonon-tts/`) | Apache-2.0 | Gradium / Phonon — see `vendor/phonon-tts/LICENSE-APACHE` and `vendor/phonon-tts/THIRD_PARTY_LICENSES.md` |
+| nano-edge-tts model + front end (`drmhse/nano-edge-tts-standalone`) | Apache-2.0 | `drmhse/nano-edge-tts-standalone` on Hugging Face |
+| af_heart voice style (Kokoro-82M voice pack) | Apache-2.0 | Kokoro-82M (`hexgrad/Kokoro-82M`) |
+| ONNX Runtime Web 1.22.0 | MIT | Microsoft — loaded from jsDelivr |
 
 Hindi audio uses the device's built-in voice; no third-party voice files
 ship for Hindi.

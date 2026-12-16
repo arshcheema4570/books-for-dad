@@ -9,7 +9,7 @@ A personal and family learning app with concise book summaries (“blinks”), p
 - Hindi and English reading modes.
 - Searchable book library with category filters, saved summaries, and a focused reader with blink-by-blink navigation.
 - Browser text-to-speech with language-aware voice selection, playback controls, speed cycling, and a sleep timer.
-- English audio uses the offline **Phonon 31M** natural voice (runtime vendored in the repo; the ~35 MB voice downloads once on first English playback, then works offline). Hindi audio uses the device's built-in voice. If Phonon can't load, English falls back to the device voice.
+- English audio uses the offline **nano-edge-tts** natural voice (af_heart; runtime vendored in the repo, ONNX models download once on first English playback, then work offline). Hindi audio uses the device's built-in voice. If nano-edge-tts can't load, English falls back to the device voice and the voice status line says so.
 - Dark, sepia, and elder-friendly reading modes.
 - Installable PWA with an offline app shell. Saved books, preferences, and reading state are kept in browser storage on the device.
 
